@@ -52,6 +52,9 @@ for (const path of all) {
   expect(!/\b(oficial|official|copii|kids|children)/i.test(html), `${path}: says official, or for children`);
 }
 
+const told = JSON.stringify(WORDS).match(/\b(bronz|argint|aur\b|diamant|silver|gold\b|diamond)/i);
+expect(!told, `words.js: "${told?.[0]}" says what the trophies are`);
+
 // the two stores open together and look the same
 const missing = Object.keys(STORES).filter((name) => !STORES[name]);
 expect(missing.length !== 1, `site.js: the ${missing} address is missing, so the page still says "coming soon"`);

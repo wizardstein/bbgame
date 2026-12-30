@@ -1,8 +1,9 @@
 // Every word on the page, in both languages. Same keys, same order.
-// Four rules: the bricks in the game are play and a real one is something else;
+// Five rules: the bricks in the game are play and a real one is something else;
 // nothing here says that playing or buying coins helps the school; nothing says
 // the game is for children or that it is official; the two stores are always named
-// together, neither before the other in size or time.
+// together, neither before the other in size or time; what the trophies are stays a
+// surprise, in words, pictures and film.
 
 export const WORDS = {
   ro: {
@@ -14,7 +15,7 @@ export const WORDS = {
       scan: "Scanează cu telefonul",
       together: "în asociere cu",
       other: "English",
-      film: "Film din joc: roaba prinde cărămizi pe drum, zidul unei încăperi se umple cărămidă cu cărămidă, apoi școala e gata și câștigi trofeul de diamant.",
+      film: "Film din joc: roaba prinde cărămizi pe drum, zidul unei încăperi se umple cărămidă cu cărămidă, apoi școala e gata, cu acoperiș cu tot.",
       play: "Pornește filmul",
       pause: "Oprește filmul",
       scene: "Un zidar cu barbă și cască albă împinge o roabă plină cu cărămizi pe drumul din sat.",
@@ -32,9 +33,9 @@ export const WORDS = {
           alt: "În joc: cărămizile zboară spre un perete aproape gata, în jurul unei ferestre.",
         },
         {
-          name: "Câștigi trofee",
-          text: "Câte unul pentru fiecare școală terminată: bronz, argint, aur, diamant. De la a doua școală, drumul e tot mai iute.",
-          alt: "În joc: cele patru trofee, de bronz, de argint, de aur și de diamant.",
+          name: "Strângi trofee și surprize",
+          text: "Fiecare școală terminată îți aduce un trofeu. Care? Vezi când ajungi acolo. Pe drum mai câștigi realizări, stickere pentru album, haine, roabe și multe altele.",
+          alt: "Curtea școlii din joc, cu patru socluri. Ce e pe ele stă ascuns sub pânză roșie.",
         },
       ],
       real: "Școala adevărată",
@@ -71,7 +72,7 @@ export const WORDS = {
       scan: "Scan with your phone",
       together: "in association with",
       other: "Română",
-      film: "Film from the game: the wheelbarrow catches bricks on the road, the wall of a room fills up brick by brick, then the school is finished and you win the diamond trophy.",
+      film: "Film from the game: the wheelbarrow catches bricks on the road, the wall of a room fills up brick by brick, then the school is finished, roof and all.",
       play: "Play the film",
       pause: "Pause the film",
       scene: "A bearded bricklayer in a white hard hat pushes a wheelbarrow full of bricks down the village road.",
@@ -89,9 +90,9 @@ export const WORDS = {
           alt: "In the game: bricks fly towards a wall that is almost done, around a window.",
         },
         {
-          name: "Win trophies",
-          text: "One for every school you finish: bronze, silver, gold, diamond. From the second school on, the road gets faster.",
-          alt: "In the game: the four trophies, in bronze, silver, gold and diamond.",
+          name: "Win trophies and surprises",
+          text: "Every school you finish brings you a trophy. Which one? You’ll see when you get there. Along the way you win achievements, stickers for your album, clothes, wheelbarrows and much more.",
+          alt: "The school yard from the game, with four pedestals. What stands on them is hidden under red cloth.",
         },
       ],
       real: "The real school",

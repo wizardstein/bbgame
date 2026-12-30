@@ -11,7 +11,8 @@ The public page of the game **Școala de Meserii**. The browser game that came b
 - The four pages are plain HTML, written at build time by a small plugin in `vite.config.js`: no framework, no cookies, nothing loaded from
   elsewhere. `page/page.js` starts the film and asks the school's site for the number of donated bricks; if there is no answer, the page
   simply does not mention one.
-- Pictures and films in `page/img/` and `page/film/` were recorded from the game itself. Colours come from its `game/ui/look.gd`.
+- Pictures and films in `page/img/` and `page/film/` were recorded from the game itself. Colours come from its `game/ui/look.gd`. What the
+  trophies are stays a surprise: in `surpriza.webp` a cloth covers them (the one thing the game does not have), and the films stop before one.
 - `vercel.json` says whom the browser may talk to. A new address there also goes into `page/privacy.js`.
 - `npm run build && npm run check`: every link answers, both languages match, the privacy page names whom the page talks to.
 

@@ -36,7 +36,7 @@ const step = (lang, picture) => (s) => `
 const PICTURES = [
   { ro: "arunci-ro", en: "arunci-en" },
   { ro: "zidesti", en: "zidesti" },
-  { ro: "trofee-ro", en: "trofee-en" },
+  { ro: "surpriza", en: "surpriza" },
 ];
 
 export function home(lang) {
