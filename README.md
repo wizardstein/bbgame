@@ -19,9 +19,11 @@ The public page of the game **Școala de Meserii**. The browser game that came b
 
 The game opens in the App Store and in Google Play on the same day, and the page treats them alike.
 
-1. Put both addresses in `STORES`, in `page/site.js`. With only one, the page keeps saying "coming soon" and `npm run check` fails, naming
+1. Privacy (`page/privacy.js`) speaks only of the iPhone and iPad game, because that is the one that exists. Write the Android game's part
+   beside it, from its code: a section after `ios`, and its heading in "how long data stays", in both languages.
+2. Put both addresses in `STORES`, in `page/site.js`. With only one, the page keeps saying "coming soon" and `npm run check` fails, naming
    the missing one. With both, it shows two equal buttons and, on computers, a QR code that leads to the page itself.
-2. Build, check, deploy.
+3. Build, check, deploy.
 
 ## Commands
 
