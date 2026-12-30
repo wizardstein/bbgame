@@ -1,17 +1,17 @@
 // Every word on the page, in both languages. Same keys, same order.
-// Three rules: the bricks in the game are play and a real one is something else;
+// Four rules: the bricks in the game are play and a real one is something else;
 // nothing here says that playing or buying coins helps the school; nothing says
-// the game is for children or that it is official.
+// the game is for children or that it is official; the two stores are always named
+// together, neither before the other in size or time.
 
 export const WORDS = {
   ro: {
     home: {
       title: "Școala de Meserii",
       what: "Prinzi cărămizi cu roaba, le arunci la zid și ridici cu ele o școală întreagă.",
-      soon: "În curând în App Store.",
-      store: "Descarcă din App\u00a0Store",
+      soon: "În curând în App\u00a0Store și Google\u00a0Play.",
+      stores: { appStore: "Descarcă din App\u00a0Store", googlePlay: "Descarcă din Google\u00a0Play" },
       scan: "Scanează cu telefonul",
-      next: "Urmează și Google\u00a0Play.",
       together: "în asociere cu",
       other: "English",
       film: "Film din joc: roaba prinde cărămizi pe drum, zidul unei încăperi se umple cărămidă cu cărămidă, apoi școala e gata și primește trofeul de diamant.",
@@ -61,10 +61,9 @@ export const WORDS = {
     home: {
       title: "Școala de Meserii",
       what: "Catch bricks, throw them at the walls and build a whole school with them.",
-      soon: "Coming soon to the App Store.",
-      store: "Download on the App\u00a0Store",
+      soon: "Coming\u00a0soon to the App\u00a0Store and Google\u00a0Play.",
+      stores: { appStore: "Get it on the App\u00a0Store", googlePlay: "Get it on Google\u00a0Play" },
       scan: "Scan with your phone",
-      next: "Google\u00a0Play is next.",
       together: "in association with",
       other: "Română",
       film: "Film from the game: the wheelbarrow catches bricks on the road, the wall of a room fills up brick by brick, then the school is finished and gets its diamond trophy.",

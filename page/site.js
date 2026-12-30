@@ -1,9 +1,13 @@
 // The few things that change from the outside. Everything else is in words.js.
 
-// The game's App Store address. Empty = the page says "coming soon". Fill it in
-// (https://apps.apple.com/app/id...) and every page gets the real button, with a
-// QR code on computers.
-export const APP_STORE_URL = "";
+// The game's address in each store. It opens in both on the same day, so the page says
+// "coming soon" until both are filled in. Then it gets two equal buttons and, on
+// computers, a QR code of the page itself, where each phone finds its own store.
+export const STORES = {
+  appStore: "", // https://apps.apple.com/app/id...
+  googlePlay: "", // https://play.google.com/store/apps/details?id=...
+};
+export const IN_STORES = Object.values(STORES).every(Boolean);
 
 // Where questions go, on both privacy pages and in the footer.
 export const CONTACT_URL = "https://www.rainbowapps.org";

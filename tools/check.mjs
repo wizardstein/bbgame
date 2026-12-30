@@ -2,7 +2,7 @@
 // sections in both languages, and a privacy page that names whoever the code talks to.
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
-import { PATHS } from "../page/site.js";
+import { PATHS, STORES } from "../page/site.js";
 import { WORDS } from "../page/words.js";
 
 const root = join(import.meta.dirname, "..");
@@ -40,6 +40,16 @@ for (const path of all) {
   const html = page(path);
   expect(html.match(/<h1\b/g)?.length === 1, `${path}: not exactly one h1`);
   expect(!/\b(oficial|official|copii|kids|children)/i.test(html), `${path}: says official, or for children`);
+}
+
+// the two stores open together and look the same
+const missing = Object.keys(STORES).filter((name) => !STORES[name]);
+expect(missing.length !== 1, `site.js: the ${missing} address is missing, so the page still says "coming soon"`);
+for (const path of Object.values(PATHS.home)) {
+  const html = page(path);
+  const named = (name) => html.match(name)?.length;
+  expect(named(/App.Store/g) === named(/Google.Play/g), `${path}: one store is named more often than the other`);
+  expect(!/iPhone|iPad|\biOS|Android/i.test(html), `${path}: speaks of one kind of phone`);
 }
 
 // whoever the page may talk to is allowed by the browser rules and named in the privacy page

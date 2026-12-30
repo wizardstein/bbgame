@@ -7,15 +7,23 @@ The public page of the game **Școala de Meserii**. The browser game that came b
 | `/`, `/en/` | The game's page, Romanian and English | `page/home.js` |
 | `/confidentialitate/`, `/en/privacy/` | Privacy, for the game and for this page | `page/privacy.js` |
 
-- **The words** of the page are in `page/words.js`, both languages side by side. The three rules at the top of it bind.
-- **When the game is in the App Store:** put its address in `APP_STORE_URL` in `page/site.js` and deploy. "Coming soon" becomes the real
-  button on every page, with a QR code on computers. `CONTACT_URL` is next to it.
+- **The words** of the page are in `page/words.js`, both languages side by side. The four rules at the top of it bind.
 - The four pages are plain HTML, written at build time by a small plugin in `vite.config.js`: no framework, no cookies, nothing loaded from
   elsewhere. `page/page.js` starts the film and asks the school's site for the number of donated bricks; if there is no answer, the page
   simply does not mention one.
 - Pictures and films in `page/img/` and `page/film/` were recorded from the game itself. Colours come from its `game/ui/look.gd`.
 - `vercel.json` says whom the browser may talk to. A new address there also goes into `page/privacy.js`.
 - `npm run build && npm run check`: every link answers, both languages match, the privacy page names whom the page talks to.
+
+## Launch day
+
+The game opens in the App Store and in Google Play on the same day, and the page treats them alike.
+
+1. Put both addresses in `STORES`, in `page/site.js`. With only one, the page keeps saying "coming soon" and `npm run check` fails, naming
+   the missing one. With both, it shows two equal buttons and, on computers, a QR code that leads to the page itself.
+2. Build, check, deploy.
+
+## Commands
 
 ```bash
 npm install

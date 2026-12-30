@@ -1,6 +1,6 @@
 import qrcode from "qrcode-generator";
 import { esc, footer, languageLink, layout, outside } from "./parts.js";
-import { APP_STORE_URL, SCHOOL } from "./site.js";
+import { IN_STORES, PATHS, SCHOOL, SITE, STORES } from "./site.js";
 import { WORDS } from "./words.js";
 
 /** A QR code as one SVG path, drawn at build time: nothing to load, nobody to ask. */
@@ -14,16 +14,14 @@ function qr(url) {
   return `<svg viewBox="-2 -2 ${n + 4} ${n + 4}" shape-rendering="crispEdges" aria-hidden="true"><path d="${d}" /></svg>`;
 }
 
-/** "Coming soon", or the real button once site.js knows the address. */
-function store(w) {
-  if (!APP_STORE_URL) {
-    return `<p class="plate soon"><strong>${w.soon}</strong> ${w.next}</p>`;
-  }
-  return `<div class="store">
-            <a class="button" href="${esc(APP_STORE_URL)}">${w.store}</a>
-            <p class="scan">${qr(APP_STORE_URL)}<span>${w.scan}</span></p>
-            <p class="next">${w.next}</p>
-          </div>`;
+/** "Coming soon", or the real buttons once site.js knows both addresses. */
+function stores(lang, w) {
+  if (!IN_STORES) return `<p class="plate soon">${w.soon}</p>`;
+  const button = ([name, url]) => `
+          <a class="button" href="${esc(url)}">${w.stores[name]}</a>`;
+  return `<div class="stores">${Object.entries(STORES).map(button).join("")}
+          <p class="scan">${qr(SITE + PATHS.home[lang])}<span>${w.scan}</span></p>
+        </div>`;
 }
 
 const step = (lang, picture) => (s) => `
@@ -48,7 +46,7 @@ export function home(lang) {
     lang,
     kind: "home",
     title: w.title,
-    description: APP_STORE_URL ? w.what : `${w.what} ${w.soon}`,
+    description: IN_STORES ? w.what : `${w.what} ${w.soon}`,
     body: `    <header class="hero">
       <picture class="scene">
         <source media="(min-aspect-ratio: 1/1)" srcset="/page/img/sat-lat.webp" width="2400" height="1265" />
@@ -62,7 +60,7 @@ export function home(lang) {
       <h1 lang="ro"><span>Școala de</span> <span>Meserii</span></h1>
       <div class="pitch">
         <p class="what">${w.what}</p>
-        ${store(w)}
+        ${stores(lang, w)}
       </div>
       <div class="film">
         <video src="/page/film/joc-${lang}.mp4" poster="/page/img/afis-${lang}.webp" width="600" height="1304" muted loop playsinline controls preload="none" aria-label="${esc(w.film)}"></video>
