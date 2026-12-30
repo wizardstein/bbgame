@@ -7,7 +7,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check": "node tools/check.mjs"
   },
   "dependencies": {
     "@fontsource/baloo-2": "^5.2.7",
@@ -18,6 +19,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
+    "qrcode-generator": "^2.0.4",
     "vite": "^5.4.11"
   }
 }
