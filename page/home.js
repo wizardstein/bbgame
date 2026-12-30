@@ -52,11 +52,13 @@ export function home(lang) {
         <source media="(min-aspect-ratio: 1/1)" srcset="/page/img/sat-lat.webp" width="2400" height="1265" />
         <img src="/page/img/sat-900.webp" srcset="/page/img/sat-900.webp 900w, /page/img/sat-1500.webp 1500w" sizes="100vw" width="1500" height="1482" alt="${esc(w.scene)}" />
       </picture>
-      <div class="brand">
-        <img src="/page/img/beard_brothers.png" width="444" height="444" alt="Beard Brothers" />
-        <p>${w.together} <img src="/page/img/rainbowapps.svg" width="1200" height="160" alt="RainbowApps" /></p>
+      <div class="top">
+        <div class="brand">
+          <img src="/page/img/beard_brothers.png" width="444" height="444" alt="Beard Brothers" />
+          <p>${w.together} <img src="/page/img/rainbowapps.svg" width="1200" height="160" alt="RainbowApps" /></p>
+        </div>
+        ${languageLink(lang, "home")}
       </div>
-      ${languageLink(lang, "home")}
       <h1 lang="ro"><span>Școala de</span> <span>Meserii</span></h1>
       <div class="pitch">
         <p class="what">${w.what}</p>
@@ -82,9 +84,9 @@ export function home(lang) {
           <p>${w.realApart}</p>
           <a class="donate" ${outside(donate)}><img src="/page/img/gold_brick.svg" width="266" height="156" alt="" />${w.donate}</a>
         </div>
-        <div class="count" hidden data-from="${SCHOOL}/api/public/stats" data-words="${esc(JSON.stringify(w.counter))}">
+        <div class="count" hidden data-from="${SCHOOL}/api/public/stats" data-words="${esc(JSON.stringify([w.counter, w.wall]))}">
           <p class="sum"></p>
-          <p class="key" data-text="${esc(w.wall)}"></p>
+          <p class="key"></p>
         </div>
       </section>
     </main>

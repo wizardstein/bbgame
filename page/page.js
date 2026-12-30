@@ -9,21 +9,24 @@ const count = document.querySelector(".count");
 if (count) showCount(count);
 
 /** The film plays by itself, silent, while it is on screen. Not with Reduce Motion or
- *  Save-Data, and not if the phone refuses (Low Power Mode): then the picture stays,
- *  with a play button on it. Without this script, the browser's own controls do it. */
+ *  Save-Data, and not if the phone refuses (Low Power Mode) or the film does not come:
+ *  then the picture stays, with a play button on it. Without this script, the browser's own controls do it. */
 function runFilm(film, button) {
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
   let wanted = !calm.matches && !navigator.connection?.saveData;
   let seen = false;
 
+  const stop = () => {
+    wanted = false;
+    update();
+  };
   const update = () => {
     button.setAttribute("aria-label", wanted ? button.dataset.pause : button.dataset.play);
     button.classList.toggle("playing", wanted);
     if (!wanted || !seen) return film.pause();
+    if (film.error) film.load(); // it broke on the way: try again from the start
     film.play().catch((error) => {
-      if (error.name !== "NotAllowedError") return; // paused again before it started
-      wanted = false;
-      update();
+      if (error.name !== "AbortError") stop(); // AbortError: paused again before it started
     });
   };
 
@@ -34,10 +37,8 @@ function runFilm(film, button) {
     wanted = !wanted;
     update();
   });
-  calm.addEventListener("change", () => {
-    if (calm.matches) wanted = false;
-    update();
-  });
+  film.addEventListener("error", stop);
+  calm.addEventListener("change", () => calm.matches && stop());
   new IntersectionObserver(([entry]) => {
     seen = entry.isIntersecting;
     update();
@@ -55,10 +56,12 @@ async function showCount(box) {
 
     const lang = document.documentElement.lang;
     const say = (n) => Math.round(n).toLocaleString(lang === "ro" ? "ro-RO" : "en-GB", { useGrouping: "always" });
-    const words = JSON.parse(box.dataset.words)[new Intl.PluralRules(lang).select(sold)];
-    const [sum, key] = box.children;
-    sum.textContent = words.replace("{n}", say(sold));
-    key.textContent = key.dataset.text.replace("{each}", say(total / WALL)).replace("{total}", say(total));
+    const [counter, key] = JSON.parse(box.dataset.words);
+    const plural = (words, n) => words[new Intl.PluralRules(lang).select(n)];
+    const each = Math.round(total / WALL);
+    const sum = box.firstElementChild;
+    sum.textContent = plural(counter, sold).replace("{n}", say(sold));
+    box.lastElementChild.textContent = plural(key, each).replace("{each}", say(each)).replace("{total}", say(total));
     sum.after(wall(Math.max(1, Math.floor((sold / total) * WALL))));
     box.hidden = false;
   } catch {

@@ -60,7 +60,7 @@ h3,
   text-wrap: balance;
 }
 h2 {
-  font-size: clamp(1.75rem, 1.2rem + 2.4vw, 3rem);
+  font-size: min(clamp(1.75rem, 1.2rem + 2.4vw, 3rem), 12.5vw);
   line-height: 1.08;
 }
 h3 {
@@ -163,7 +163,7 @@ a.plate {
   isolation: isolate;
   overflow: hidden;
   display: grid;
-  grid-template: "brand lang" auto "title title" auto "pitch film" 1fr / minmax(0, 1fr) minmax(150px, var(--film));
+  grid-template: "top top" auto "title title" auto "pitch film" 1fr / minmax(0, 1fr) minmax(150px, var(--film));
   column-gap: 16px;
   min-height: min(100svh, 150vw + 300px);
   padding: 12px var(--side) 24px;
@@ -178,9 +178,17 @@ a.plate {
   width: 100%;
 }
 
-.brand {
-  grid-area: brand;
+.top {
+  grid-area: top;
   display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+/* With enlarged text the words go under the logo, not under the language button. */
+.brand {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 10px;
 }
@@ -192,16 +200,13 @@ a.plate {
   font-weight: 800;
   font-size: 0.875rem;
   line-height: 1.2;
-  white-space: nowrap;
 }
 .brand p img {
   width: 104px;
   margin-top: 5px;
 }
 .lang {
-  grid-area: lang;
-  justify-self: end;
-  align-self: start;
+  flex: none;
 }
 
 /* The game's title: three hard layers, milk on brick on ink. */
@@ -493,11 +498,12 @@ a.plate {
     grid-template-columns: minmax(0, 1fr) 130px;
     column-gap: 12px;
   }
+  .top,
   .brand {
     gap: 8px;
   }
   .brand > img {
-    width: 72px;
+    width: 66px;
   }
   .brand p {
     font-size: 0.75rem;
@@ -615,7 +621,7 @@ a.plate {
 @media (min-aspect-ratio: 1/1) {
   .hero {
     --film: min(27vw, (100svh - 110px) * 0.46);
-    grid-template: "brand lang" auto "title film" auto "pitch film" 1fr / minmax(0, 1fr) minmax(170px, var(--film));
+    grid-template: "top top" auto "title film" auto "pitch film" 1fr / minmax(0, 1fr) minmax(170px, var(--film));
     min-height: min(100svh, 70vw);
   }
   .hero h1 {
@@ -638,8 +644,8 @@ a.plate {
   .brand > img {
     width: 120px;
   }
-  .lang {
-    grid-area: brand;
+  .top {
+    grid-column: 1;
   }
   .film {
     grid-row: 1 / -1;

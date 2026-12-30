@@ -14,7 +14,7 @@ export const WORDS = {
       scan: "Scanează cu telefonul",
       together: "în asociere cu",
       other: "English",
-      film: "Film din joc: roaba prinde cărămizi pe drum, zidul unei încăperi se umple cărămidă cu cărămidă, apoi școala e gata și primește trofeul de diamant.",
+      film: "Film din joc: roaba prinde cărămizi pe drum, zidul unei încăperi se umple cărămidă cu cărămidă, apoi școala e gata și câștigi trofeul de diamant.",
       play: "Pornește filmul",
       pause: "Oprește filmul",
       scene: "Un zidar cu barbă și cască albă împinge o roabă plină cu cărămizi pe drumul din sat.",
@@ -23,7 +23,7 @@ export const WORDS = {
       steps: [
         {
           name: "Prinzi cărămizi",
-          text: "Împingi roaba prin sat și ocolești <span>„Birocrație”</span>, <span>„Merge și-așa”</span> și <span>„Las' pe mâine”</span>. La zid, atingi ecranul și arunci tot.",
+          text: "Împingi roaba prin sat și ocolești <span>„Birocrație”</span>, <span>„Merge și-așa”</span> și <span>„Las’ pe mâine”</span>. La zid, atingi ecranul și arunci tot.",
           alt: "În joc: zidarul aruncă la zid cărămizile din roabă și primește „Perfect!”, plus 100.",
         },
         {
@@ -33,7 +33,7 @@ export const WORDS = {
         },
         {
           name: "Câștigi trofee",
-          text: "Câte unul pentru fiecare școală terminată: bronz, argint, aur, diamant. La a doua școală, drumul se face mai iute.",
+          text: "Câte unul pentru fiecare școală terminată: bronz, argint, aur, diamant. De la a doua școală, drumul e tot mai iute.",
           alt: "În joc: cele patru trofee, de bronz, de argint, de aur și de diamant.",
         },
       ],
@@ -41,13 +41,18 @@ export const WORDS = {
       realText: "Beard Brothers ridică la Florești o școală de meserii, din donații.",
       realApart: "Cărămizile din joc sunt joacă. Una adevărată costă 50\u00a0de\u00a0lei și rămâne în școală.",
       donate: "Donează o cărămidă reală",
-      // {n} = how many were donated, {total} = the goal, {each} = how many real bricks one drawn brick stands for
+      // The key of each line is the plural that Romanian asks for. {n} = how many were donated;
+      // {each} = how many real bricks one drawn brick stands for, {total} = the goal.
       counter: {
         one: "{n} cărămidă donată",
         few: "{n} cărămizi donate",
         other: "{n} de cărămizi donate",
       },
-      wall: "O cărămidă din desen ține loc de {each} adevărate. Ținta e {total}.",
+      wall: {
+        one: "O cărămidă din desen înseamnă una adevărată. Ținta: {total}.",
+        few: "O cărămidă din desen înseamnă {each} cărămizi adevărate. Ținta: {total}.",
+        other: "O cărămidă din desen înseamnă {each} de cărămizi adevărate. Ținta: {total}.",
+      },
     },
     foot: { privacy: "Confidențialitate", contact: "Contact", publisher: "Publicat de", home: "Pagina jocului" },
     privacy: {
@@ -66,7 +71,7 @@ export const WORDS = {
       scan: "Scan with your phone",
       together: "in association with",
       other: "Română",
-      film: "Film from the game: the wheelbarrow catches bricks on the road, the wall of a room fills up brick by brick, then the school is finished and gets its diamond trophy.",
+      film: "Film from the game: the wheelbarrow catches bricks on the road, the wall of a room fills up brick by brick, then the school is finished and you win the diamond trophy.",
       play: "Play the film",
       pause: "Pause the film",
       scene: "A bearded bricklayer in a white hard hat pushes a wheelbarrow full of bricks down the village road.",
@@ -85,7 +90,7 @@ export const WORDS = {
         },
         {
           name: "Win trophies",
-          text: "One for every school you finish: bronze, silver, gold, diamond. With the second school, the road gets faster.",
+          text: "One for every school you finish: bronze, silver, gold, diamond. From the second school on, the road gets faster.",
           alt: "In the game: the four trophies, in bronze, silver, gold and diamond.",
         },
       ],
@@ -94,7 +99,11 @@ export const WORDS = {
       realApart: "The bricks in the game are just for fun. A real one costs 50\u00a0lei and stays in the school.",
       donate: "Donate a real brick",
       counter: { one: "{n} brick donated", few: "{n} bricks donated", other: "{n} bricks donated" },
-      wall: "One brick in the drawing stands for {each} real ones. The goal is {total}.",
+      wall: {
+        one: "One brick in the drawing stands for one real brick. The goal is {total}.",
+        few: "One brick in the drawing stands for {each} real ones. The goal is {total}.",
+        other: "One brick in the drawing stands for {each} real ones. The goal is {total}.",
+      },
     },
     foot: { privacy: "Privacy", contact: "Contact", publisher: "Published by", home: "The game's page" },
     privacy: {
