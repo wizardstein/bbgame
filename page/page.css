@@ -480,6 +480,9 @@ a.plate {
 .text h3 + p {
   margin-top: 0;
 }
+.text a[href^="#"] {
+  white-space: nowrap; /* "scrie-ne" */
+}
 .text .lead {
   margin-top: 16px;
   font-weight: 800;
