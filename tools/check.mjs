@@ -29,12 +29,22 @@ for (const path of all) {
   }
 }
 
-// both languages say the same things, in the same order
+// both languages say the same things, in the same order: the same words' places in
+// words.js, and on the pages the same headings, each with as many sentences under it
 const shape = (value) => (typeof value === "object" ? Object.entries(value).map(([key, inside]) => [key, shape(inside)]) : 0);
 expect(JSON.stringify(shape(WORDS.ro)) === JSON.stringify(shape(WORDS.en)), "words.js: the two languages differ");
 for (const [kind, { ro, en }] of Object.entries(PATHS)) {
-  const parts = (path) => page(path).match(/<(?:section id="\w+"|section class="\w+" id="\w+"|h[1-3]\b)/g).join();
-  expect(parts(ro) === parts(en), `${kind}: the sections differ between languages`);
+  const parts = (path) => {
+    const body = page(path).split("<body>")[1];
+    return body.split(/(?=<(?:section|h[1-3]|footer)\b)/).map((part) => {
+      const words = part.replace(/<[^>]*>/g, "");
+      const name = part.match(/^<(?:section[^>]* id="\w+"|\w+)/)?.[0];
+      return { name, words, size: [name, part.match(/<p\b/g)?.length, words.match(/[.!?](?=[\s”]|$)/g)?.length].join() };
+    });
+  };
+  const [a, b] = [parts(ro), parts(en)];
+  const odd = a.findIndex((part, i) => part.size !== b[i]?.size);
+  expect(a.length === b.length && odd < 0, `${kind}: the languages differ at "${(a[odd]?.words ?? "the end").trim().split("\n")[0]}"`);
 }
 for (const path of all) {
   const html = page(path);
