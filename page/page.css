@@ -642,6 +642,7 @@ a.plate {
   }
   .road li:last-child::before {
     margin-right: 0;
+    background-size: calc((100% + 32px) / 5) 100%;
   }
   .road li img,
   .road li:nth-child(even) img {
@@ -663,6 +664,9 @@ a.plate {
   }
   .old {
     padding-top: 72px;
+  }
+  .old > img {
+    align-self: end;
   }
   .old > div {
     padding-bottom: 72px;

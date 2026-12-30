@@ -39,7 +39,7 @@ export const WORDS = {
       ],
       real: "Școala adevărată",
       realText: "Beard Brothers ridică la Florești o școală de meserii, din donații.",
-      realApart: "Cărămizile din joc sunt joacă. Una adevărată costă 50 de lei și rămâne în școală.",
+      realApart: "Cărămizile din joc sunt joacă. Una adevărată costă 50\u00a0de\u00a0lei și rămâne în școală.",
       donate: "Donează o cărămidă reală",
       // {n} = how many were donated, {total} = the goal, {each} = how many real bricks one drawn brick stands for
       counter: {
@@ -97,7 +97,7 @@ export const WORDS = {
       ],
       real: "The real school",
       realText: "Beard Brothers is building a trade school in Florești, Romania, from donations.",
-      realApart: "The bricks in the game are just for fun. A real one costs 50 lei and stays in the school.",
+      realApart: "The bricks in the game are just for fun. A real one costs 50\u00a0lei and stays in the school.",
       donate: "Donate a real brick",
       counter: { one: "{n} brick donated", few: "{n} bricks donated", other: "{n} bricks donated" },
       wall: "One brick in the drawing stands for {each} real ones. The goal is {total}.",
