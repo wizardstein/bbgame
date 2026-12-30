@@ -1,4 +1,24 @@
-# Beard Brothers — Brick Catcher 🧱
+# joaca.beard-brothers.ro
+
+The public page of **Școala de Meserii**, the iPhone and iPad game, and the browser game that came before it.
+
+| Address | What it is | Where it is written |
+| --- | --- | --- |
+| `/`, `/en/` | The game's page, Romanian and English | `page/home.js` |
+| `/confidentialitate/`, `/en/privacy/` | Privacy, for the game and for this page | `page/privacy.js` |
+| `/clasic/` | The browser game (React), below | `clasic/index.html`, `src/` |
+
+- **The words** of the page are in `page/words.js`, both languages side by side. The three rules at the top of it bind.
+- **When the game is in the App Store:** put its address in `APP_STORE_URL` in `page/site.js` and deploy. "Coming soon" becomes the real
+  button on every page, with a QR code on computers. `CONTACT_URL` is next to it.
+- The four pages are plain HTML, written at build time by a small plugin in `vite.config.js`: no framework, no cookies, nothing loaded from
+  elsewhere. `page/page.js` starts the film and asks the school's site for the number of donated bricks; if there is no answer, the page
+  simply does not mention one.
+- Pictures and films in `page/img/` and `page/film/` were recorded from the game itself. Colours come from its `game/ui/look.gd`.
+- `vercel.json` says whom the browser may talk to. A new address there also goes into `page/privacy.js`.
+- `npm run build && npm run check`: every link answers, both languages match, the privacy page names whom the page talks to.
+
+# The browser game: Brick Catcher 🧱
 
 A catchy, shareable arcade game for the **Beard Brothers** NGO (Cluj-Napoca) promoting
 its flagship campaign — the **Beard Brothers School in Florești**, built brick by brick
@@ -32,13 +52,13 @@ This is a faithful implementation of the Claude Design handoff (2.5D pseudo-3D C
 - React mounts the engine onto a `<canvas>` and subscribes to `onScreen` / `onLang`
   callbacks. Hot per-frame values (score, lives, combo) are written **imperatively** to DOM
   nodes — kept out of React state to avoid re-render thrash.
-- Fonts: **Baloo 2** + **Nunito** (Google Fonts).
+- Fonts: **Baloo 2** + **Nunito**, self-hosted.
 
 ## Development
 
 ```bash
 npm install
-npm run dev      # http://localhost:5173
+npm run dev      # http://localhost:5173 (the browser game: /clasic/)
 npm run build    # output in dist/
 npm run preview
 ```
