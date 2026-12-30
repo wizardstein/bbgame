@@ -11,7 +11,7 @@ const wrong = [];
 const expect = (ok, what) => ok || wrong.push(what);
 
 const page = (path) => read(join("dist", path, "index.html"));
-const all = [...Object.values(PATHS).flatMap(Object.values), "/clasic/"];
+const all = Object.values(PATHS).flatMap(Object.values);
 
 // every address on our own site is a file that was built
 for (const path of all) {
@@ -36,7 +36,7 @@ for (const [kind, { ro, en }] of Object.entries(PATHS)) {
   const parts = (path) => page(path).match(/<(?:section id="\w+"|section class="\w+" id="\w+"|h[1-3]\b)/g).join();
   expect(parts(ro) === parts(en), `${kind}: the sections differ between languages`);
 }
-for (const path of Object.values(PATHS).flatMap(Object.values)) {
+for (const path of all) {
   const html = page(path);
   expect(html.match(/<h1\b/g)?.length === 1, `${path}: not exactly one h1`);
   expect(!/\b(oficial|official|copii|kids|children)/i.test(html), `${path}: says official, or for children`);

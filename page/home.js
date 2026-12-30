@@ -89,15 +89,6 @@ export function home(lang) {
           <p class="key" data-text="${esc(w.wall)}"></p>
         </div>
       </section>
-
-      <section class="old" id="clasic" aria-labelledby="clasic-titlu">
-        <div>
-          <h2 id="clasic-titlu">${APP_STORE_URL ? w.oldLater : w.old}</h2>
-          <p>${w.oldText}</p>
-          <a class="button" href="/clasic/">${w.oldPlay}</a>
-        </div>
-        <img src="/page/img/clasic.webp" width="640" height="800" loading="lazy" decoding="async" alt="${esc(w.oldAlt)}" />
-      </section>
     </main>
 
 ${footer(lang, "home")}`,

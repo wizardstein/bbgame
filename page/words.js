@@ -48,11 +48,6 @@ export const WORDS = {
         other: "{n} de cărămizi donate",
       },
       wall: "O cărămidă din desen ține loc de {each} adevărate. Ținta e {total}.",
-      old: "Până atunci, joacă varianta din browser",
-      oldLater: "Joacă și varianta din browser",
-      oldText: "Tot cu roaba, tot după cărămizi. Merge pe telefon și pe calculator, fără instalare.",
-      oldPlay: "Joacă în browser",
-      oldAlt: "Varianta din browser: roaba prinde cărămizi care cad pe drum.",
     },
     foot: { privacy: "Confidențialitate", contact: "Contact", publisher: "Publicat de", home: "Pagina jocului" },
     privacy: {
@@ -101,11 +96,6 @@ export const WORDS = {
       donate: "Donate a real brick",
       counter: { one: "{n} brick donated", few: "{n} bricks donated", other: "{n} bricks donated" },
       wall: "One brick in the drawing stands for {each} real ones. The goal is {total}.",
-      old: "Until then, play the browser version",
-      oldLater: "There is a browser version too",
-      oldText: "Same wheelbarrow, same hunt for bricks. It runs on phones and computers, with nothing to install. It opens in Romanian: tap EN for English.",
-      oldPlay: "Play in the browser",
-      oldAlt: "The browser version: the wheelbarrow catches bricks falling onto the road.",
     },
     foot: { privacy: "Privacy", contact: "Contact", publisher: "Published by", home: "The game's page" },
     privacy: {

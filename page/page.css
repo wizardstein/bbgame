@@ -19,7 +19,6 @@
   --sun: #ffd21f;
   --sun-edge: #b8860b;
   --brick: #d9492b;
-  --teal: #0f7f79;
   --gold: #ffad0a;
   --gold-edge: #c97c00;
   --sky: #69c1dd;
@@ -431,31 +430,6 @@ a.plate {
   stroke-width: 1;
 }
 
-/* --- the old game --- */
-
-.old {
-  display: grid;
-  gap: 28px;
-  justify-content: center;
-  padding: 56px var(--side) 0;
-  background: var(--teal);
-  color: var(--milk);
-}
-.old > div {
-  max-width: 560px;
-}
-.old p {
-  margin: 14px 0 22px;
-  font-weight: 800;
-}
-.old > img {
-  justify-self: center;
-  width: min(300px, 78vw);
-  border: solid var(--ink);
-  border-width: 5px 5px 0;
-  border-radius: 22px 22px 0 0;
-}
-
 .foot {
   padding: 24px var(--side) calc(28px + env(safe-area-inset-bottom));
   background: var(--ink);
@@ -653,23 +627,13 @@ a.plate {
     margin-top: 24px;
   }
 
-  .real,
-  .old {
+  .real {
     grid-template-columns: repeat(2, minmax(0, 528px));
     align-items: center;
     gap: 64px;
   }
   .real:has(.count[hidden]) {
     grid-template-columns: minmax(0, 560px);
-  }
-  .old {
-    padding-top: 72px;
-  }
-  .old > img {
-    align-self: end;
-  }
-  .old > div {
-    padding-bottom: 72px;
   }
 }
 

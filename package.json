@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Beard Brothers — Cărămidă cu cărămidă (brick-catcher awareness game)",
+  "description": "The public page of the game Școala de Meserii",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -11,14 +11,9 @@
     "check": "node tools/check.mjs"
   },
   "dependencies": {
-    "@fontsource/baloo-2": "^5.2.7",
-    "@fontsource/nunito": "^5.2.7",
-    "@vercel/analytics": "^2.0.1",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "@vercel/analytics": "^2.0.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.4",
     "qrcode-generator": "^2.0.4",
     "vite": "^5.4.11"
   }

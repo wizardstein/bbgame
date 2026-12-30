@@ -1,11 +1,9 @@
 import { resolve } from "node:path";
 import { defineConfig } from "vite";
-import react from "@vitejs/plugin-react";
 import { home } from "./page/home.js";
 import { privacy } from "./page/privacy.js";
 
-// The game's page is plain HTML, written once for both languages; the old browser
-// game (React) lives at /clasic/.
+// The pages are plain HTML, written once for both languages.
 const PAGES = {
   "/index.html": () => home("ro"),
   "/en/index.html": () => home("en"),
@@ -23,10 +21,10 @@ const pages = {
 
 export default defineConfig({
   appType: "mpa",
-  plugins: [react(), pages],
+  plugins: [pages],
   build: {
     rollupOptions: {
-      input: [...Object.keys(PAGES), "/clasic/index.html"].map((p) => resolve(import.meta.dirname, `.${p}`)),
+      input: Object.keys(PAGES).map((p) => resolve(import.meta.dirname, `.${p}`)),
     },
   },
 });

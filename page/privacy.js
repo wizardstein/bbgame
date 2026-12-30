@@ -38,8 +38,6 @@ const TEXT = {
         <p>Pagina stă la Vercel, care vede adresa IP a browserului, ca la orice pagină. Vizitele le numără Vercel Web Analytics: adresa paginii, ora, de unde ai venit, țara, regiunea și orașul, browserul, sistemul și tipul dispozitivului. Vizitatorii se deosebesc după un cod calculat din cerere, care se aruncă după 24 de ore. ${link(ANALYTICS, "Ce spune Vercel despre asta")}.</p>
         <h3>Numărul de cărămizi donate</h3>
         <p>Browserul tău îl cere direct de la scoala.beard-brothers.ro.</p>
-        <h3>Varianta din browser</h3>
-        <p>Recordul și sunetul oprit se țin minte în browserul tău. Vercel Web Analytics numără și ce se întâmplă în ea: turele începute și terminate, cu scorul lor, rangurile, panourile deschise și apăsările pe butoanele de donat, de distribuit și de RainbowApps.</p>
       </section>
 
       <section id="contact">
@@ -75,8 +73,6 @@ const TEXT = {
         <p>The page is hosted by Vercel, which sees your browser's IP address, as with any page. Visits are counted by Vercel Web Analytics: the page address, the time, where you came from, country, region and city, browser, system and type of device. Visitors are told apart by a code calculated from the request, which is discarded after 24 hours. ${link(ANALYTICS, "What Vercel says about it")}.</p>
         <h3>The number of donated bricks</h3>
         <p>Your browser asks scoala.beard-brothers.ro for it directly.</p>
-        <h3>The browser version</h3>
-        <p>Your record and the muted sound are remembered in your browser. Vercel Web Analytics also counts what happens in it: runs started and finished, with their score, ranks, billboards opened, and taps on the donate, share and RainbowApps buttons.</p>
       </section>
 
       <section id="contact">
