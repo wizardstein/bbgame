@@ -7,7 +7,7 @@ The public page of the game **Școala de Meserii**. The browser game that came b
 | `/`, `/en/` | The game's page, Romanian and English | `page/home.js` |
 | `/confidentialitate/`, `/en/privacy/` | Privacy, for the game and for this page | `page/privacy.js` |
 
-- **The words** of the page are in `page/words.js`, both languages side by side. The four rules at the top of it bind.
+- **The words** of the page are in `page/words.js`, both languages side by side. The five rules at the top of it bind.
 - The four pages are plain HTML, written at build time by a small plugin in `vite.config.js`: no framework, no cookies, nothing loaded from
   elsewhere. `page/page.js` starts the film and asks the school's site for the number of donated bricks; if there is no answer, the page
   simply does not mention one.

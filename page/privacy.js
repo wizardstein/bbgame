@@ -25,7 +25,7 @@ const TEXT = {
         <p>Progresul, cărămizile, monedele, hainele și trofeele se scriu pe telefon sau pe tabletă și în iCloud-ul tău, ca să le găsești și pe celălalt dispozitiv. Lângă ele stau numerele tranzacțiilor Apple prin care ai luat monede și câte un cod pentru fiecare dispozitiv, ca nimic să nu se numere de două ori. Codul e calculat: identificatorul dispozitivului nu se scrie și nu se trimite. Noi nu putem vedea salvarea.</p>
         <p>Ultimele 30 de ture, cu data, scorul, durata și distanța lor, se țin într-o listă pe dispozitiv, la fel și setările. Jocul nu le trimite nicăieri.</p>
         <h3>Game Center</h3>
-        <p>E la alegerea ta: cât nu ești conectat, jocul nu trimite nimic acolo. Dacă ești conectat, jocul trimite la Apple scorurile, realizările și cât de plină e fiecare încăpere din școala ta. În clasamente, ceilalți jucători îți văd numele din Game Center și scorul. Ultimele liste văzute rămân pe dispozitiv.</p>
+        <p>E la alegerea ta: cât nu ești conectat, jocul nu trimite nimic acolo. Dacă ești conectat, jocul trimite la Apple scorurile, realizările și cât de plină e fiecare încăpere din școala ta. În clasamente, ceilalți jucători îți văd numele și avatarul din Game Center și scorul. Ultimele liste văzute rămân pe dispozitiv.</p>
         <h3>Monedele cumpărate</h3>
         <p>Plata se face prin Apple. Noi nu primim numele tău, cardul sau alte date de plată. Monedele susțin jocul și nu sunt o donație pentru școală.</p>
         <h3>Cărămizile donate</h3>
@@ -46,12 +46,12 @@ const TEXT = {
       </section>
 
       <section id="pastrare">
-        <h2>Cât rămân datele și cum le ștergi</h2>
+        <h2>Cât rămân datele și ce poți șterge</h2>
         <h3>Jocul de pe iPhone și iPad</h3>
         <p>Noi nu păstrăm nimic despre tine din joc. Dacă ștergi jocul, salvarea dispare de pe dispozitiv; copia din iCloud rămâne în contul tău și se întoarce dacă instalezi jocul din nou. Noi nu ajungem la ea, deci nu o putem șterge; dacă ai o întrebare despre ea, <a href="#contact">scrie-ne</a>.</p>
         <p>Scorurile și realizările stau la Apple, în contul tău Game Center, cât timp ai contul Apple. ${link(gameCenter("ro"), "Ce spune Apple despre Game Center")}.</p>
         <h3>Pagina asta</h3>
-        <p>Numărăm vizitele ca să știm câți oameni vin pe pagină și dacă ea merge. Temeiul e interesul legitim. Din numărătoare nu se păstrează nimic din care să putem afla cine ești.</p>
+        <p>Numărăm vizitele ca să știm câți oameni vin și dacă pagina merge bine. Temeiul e interesul legitim. Din numărătoare nu se păstrează nimic din care să putem afla cine ești.</p>
         <p>Dacă ai o cerere sau o nemulțumire, <a href="#contact">scrie-ne</a>. Poți depune și o plângere la autoritatea pentru protecția datelor, ${link(AUTHORITY, "ANSPDCP")}.</p>
       </section>
 
@@ -71,7 +71,7 @@ const TEXT = {
         <p>Your progress, bricks, coins, outfits and trophies are written on your phone or tablet and in your own iCloud, so you find them on your other device too. Next to them are the numbers of the Apple transactions that gave you coins and one code for each device, so that nothing is counted twice. The code is calculated: the device's identifier is neither written down nor sent. We cannot see your saved game.</p>
         <p>Your last 30 runs, with their date, score, time and distance, are kept in a list on the device, and so are the settings. The game does not send them anywhere.</p>
         <h3>Game Center</h3>
-        <p>It is up to you: while you are not signed in, the game sends nothing there. If you are signed in, the game sends Apple your scores, your achievements and how full each room of your school is. In the leaderboards, other players see your Game Center name and your score. The last lists you saw stay on the device.</p>
+        <p>It is up to you: while you are not signed in, the game sends nothing there. If you are signed in, the game sends Apple your scores, your achievements and how full each room of your school is. In the leaderboards, other players see your Game Center name and avatar, and your score. The last lists you saw stay on the device.</p>
         <h3>Coins you buy</h3>
         <p>The payment goes through Apple. We do not receive your name, your card or any other payment data. Coins support the game and are not a donation to the school.</p>
         <h3>Donated bricks</h3>
@@ -92,7 +92,7 @@ const TEXT = {
       </section>
 
       <section id="pastrare">
-        <h2>How long data stays and how to delete it</h2>
+        <h2>How long data stays and what you can delete</h2>
         <h3>The iPhone and iPad game</h3>
         <p>We keep nothing about you from the game. If you delete the game, your saved game disappears from the device; the copy in iCloud stays in your account and comes back if you install the game again. We cannot reach it, so we cannot delete it; if you have a question about it, <a href="#contact">write to us</a>.</p>
         <p>Your scores and achievements stay with Apple, in your Game Center account, for as long as you have your Apple Account. ${link(gameCenter("en"), "What Apple says about Game Center")}.</p>

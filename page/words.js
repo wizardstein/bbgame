@@ -34,8 +34,8 @@ export const WORDS = {
         },
         {
           name: "Strângi trofee și surprize",
-          text: "Fiecare școală terminată îți aduce un trofeu. Care? Vezi când ajungi acolo. Pe drum mai câștigi realizări, stickere pentru album, haine, roabe și multe altele.",
-          alt: "Curtea școlii din joc, cu patru socluri. Ce e pe ele stă ascuns sub pânză roșie.",
+          text: "Fiecare școală terminată îți aduce un trofeu. Care? Afli când ajungi acolo. Pe drum mai câștigi realizări, stickere pentru album, haine, roabe și multe altele.",
+          alt: "Patru socluri în curtea școlii. Ce e pe ele stă ascuns sub pânză roșie.",
         },
       ],
       real: "Școala adevărată",
@@ -92,7 +92,7 @@ export const WORDS = {
         {
           name: "Win trophies and surprises",
           text: "Every school you finish brings you a trophy. Which one? You’ll see when you get there. Along the way you win achievements, stickers for your album, clothes, wheelbarrows and much more.",
-          alt: "The school yard from the game, with four pedestals. What stands on them is hidden under red cloth.",
+          alt: "Four pedestals in the school yard. What stands on them is hidden under red cloth.",
         },
       ],
       real: "The real school",
