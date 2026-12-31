@@ -59,7 +59,7 @@ export const WORDS = {
     privacy: {
       title: "Confidențialitate",
       description: "Ce date folosesc jocul Școala de Meserii și pagina lui.",
-      date: "Ultima schimbare: 30 decembrie 2026",
+      date: "Ultima schimbare: 31 decembrie 2026",
     },
   },
 
@@ -110,7 +110,7 @@ export const WORDS = {
     privacy: {
       title: "Privacy",
       description: "What data the game Școala de Meserii and its page use.",
-      date: "Last changed: 30 December 2026",
+      date: "Last changed: 31 December 2026",
     },
   },
 };
