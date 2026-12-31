@@ -9,10 +9,10 @@ export const STORES = {
 };
 export const IN_STORES = Object.values(STORES).every(Boolean);
 
-// Where questions go, on both privacy pages and in the footer. The address is the one
-// the game writes to from "Trimite feedback" (game/ui/feedback.gd).
+// Where questions go, on the support and privacy pages. The address is the one the game
+// writes to from "Trimite feedback" (game/ui/feedback.gd).
 export const CONTACT_URL = "https://www.rainbowapps.org";
-export const CONTACT_MAIL = "contact@rainbowapps.org";
+export const CONTACT_MAIL = "support@rainbowapps.org";
 
 export const PUBLISHER = "RAINBOW ENGINEERING S.R.L.";
 export const SITE = "https://joaca.beard-brothers.ro";
@@ -21,5 +21,6 @@ export const SCHOOL = "https://scoala.beard-brothers.ro";
 // Same addresses in both languages, so the language switch always has a pair.
 export const PATHS = {
   home: { ro: "/", en: "/en/" },
+  support: { ro: "/suport/", en: "/en/support/" },
   privacy: { ro: "/confidentialitate/", en: "/en/privacy/" },
 };

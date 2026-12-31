@@ -55,7 +55,11 @@ export const WORDS = {
         other: "O cărămidă din desen înseamnă {each} de cărămizi adevărate. Ținta: {total}.",
       },
     },
-    foot: { privacy: "Confidențialitate", contact: "Contact", publisher: "Publicat de", home: "Pagina jocului" },
+    foot: { home: "Pagina jocului", support: "Suport", privacy: "Confidențialitate", publisher: "Publicat de" },
+    support: {
+      title: "Suport",
+      description: "Ajutor la jocul Școala de Meserii: progresul, monedele cumpărate, clasamentul și cum ne scrii.",
+    },
     privacy: {
       title: "Confidențialitate",
       description: "Ce date folosesc jocul Școala de Meserii și pagina lui.",
@@ -106,7 +110,11 @@ export const WORDS = {
         other: "One brick in the drawing stands for {each} real ones. The goal is {total}.",
       },
     },
-    foot: { privacy: "Privacy", contact: "Contact", publisher: "Published by", home: "The game's page" },
+    foot: { home: "The game's page", support: "Support", privacy: "Privacy", publisher: "Published by" },
+    support: {
+      title: "Support",
+      description: "Help with the game Școala de Meserii: progress, coins you bought, the leaderboard and how to write to us.",
+    },
     privacy: {
       title: "Privacy",
       description: "What data the game Școala de Meserii and its page use.",

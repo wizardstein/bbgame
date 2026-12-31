@@ -1,4 +1,4 @@
-import { CONTACT_URL, PATHS, PUBLISHER, SITE } from "./site.js";
+import { PATHS, PUBLISHER, SITE } from "./site.js";
 import { WORDS, otherLang } from "./words.js";
 
 export const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
@@ -53,13 +53,33 @@ export function languageLink(lang, kind) {
 
 export function footer(lang, kind) {
   const f = WORDS[lang].foot;
-  const elsewhere = kind === "home" ? "privacy" : "home";
+  const others = Object.keys(PATHS).filter((other) => other !== kind);
   return `    <footer class="foot">
       <ul>
-        <li><a href="${PATHS[elsewhere][lang]}">${f[elsewhere]}</a></li>
-        <li><a ${outside(CONTACT_URL)}>${f.contact}</a></li>
+${others.map((other) => `        <li><a href="${PATHS[other][lang]}">${f[other]}</a></li>`).join("\n")}
         <li><a href="${PATHS[kind][otherLang(lang)]}" lang="${otherLang(lang)}" hreflang="${otherLang(lang)}">${WORDS[lang].home.other}</a></li>
       </ul>
       <p>${f.publisher} ${PUBLISHER}</p>
     </footer>`;
+}
+
+/** A page of words: privacy and support. `text` starts right after the title. */
+export function textPage({ lang, kind, text }) {
+  const w = WORDS[lang];
+  return layout({
+    lang,
+    kind,
+    title: `${w[kind].title} | ${w.home.title}`,
+    description: w[kind].description,
+    body: `    <header class="bar">
+      <a class="plate" href="${PATHS.home[lang]}" lang="ro">${w.home.title}</a>
+      ${languageLink(lang, kind)}
+    </header>
+
+    <main class="text">
+      <h1>${w[kind].title}</h1>${text}
+    </main>
+
+${footer(lang, kind)}`,
+  });
 }

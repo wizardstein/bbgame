@@ -1,4 +1,4 @@
-import { esc, footer, languageLink, layout, outside } from "./parts.js";
+import { esc, outside, textPage } from "./parts.js";
 import { CONTACT_MAIL, CONTACT_URL, PATHS, PUBLISHER, SCHOOL } from "./site.js";
 import { WORDS } from "./words.js";
 
@@ -117,22 +117,5 @@ const TEXT = {
 };
 
 export function privacy(lang) {
-  const w = WORDS[lang];
-  return layout({
-    lang,
-    kind: "privacy",
-    title: `${w.privacy.title} | ${w.home.title}`,
-    description: w.privacy.description,
-    body: `    <header class="bar">
-      <a class="plate" href="${PATHS.home[lang]}" lang="ro">${w.home.title}</a>
-      ${languageLink(lang, "privacy")}
-    </header>
-
-    <main class="text">
-      <h1>${w.privacy.title}</h1>${TEXT[lang]}
-      <p class="date">${w.privacy.date}</p>
-    </main>
-
-${footer(lang, "privacy")}`,
-  });
+  return textPage({ lang, kind: "privacy", text: `${TEXT[lang]}\n      <p class="date">${WORDS[lang].privacy.date}</p>` });
 }
