@@ -24,7 +24,7 @@ const TEXT = {
         <p>Fără cont, fără reclame, fără statistici de folosire, fără urmărire.</p>
         <h3>Salvarea ta</h3>
         <p>Progresul, cărămizile, monedele, hainele și trofeele se scriu pe telefon sau pe tabletă și în iCloud-ul tău, ca să le găsești și pe celălalt dispozitiv. Lângă ele stau numerele tranzacțiilor Apple prin care ai luat monede și câte un cod pentru fiecare dispozitiv, ca nimic să nu se numere de două ori. Codul e calculat: identificatorul dispozitivului nu se scrie și nu se trimite. Noi nu putem vedea salvarea.</p>
-        <p>Ultimele 30 de jocuri, cu data și cifrele lor, se țin într-o listă pe dispozitiv, la fel și setările. Jocul nu le trimite nicăieri singur.</p>
+        <p>Ultimele 30 de jocuri și cel mai lung drum, cu data și cifrele lor, se țin într-o listă pe dispozitiv, la fel și setările. Jocul nu le trimite nicăieri singur.</p>
         <h3>Game Center</h3>
         <p>E la alegerea ta: cât nu ești conectat, jocul nu trimite nimic acolo. Dacă ești conectat, jocul trimite la Apple scorurile, timpul pe primii 2 km și cum ai mers până acolo, cel mai lung drum și cât a ținut, realizările și cât de plină e fiecare încăpere din școala ta. În clasamente, ceilalți jucători îți văd numele și avatarul din Game Center, scorul, drumul și timpul. Pe drum, în jocul lor, prietenii tăi pot vedea un alergător cu numele tău, care merge cum ai mers tu în ziua aceea pe primii 2 km. Ultimele liste pe care le-ai văzut, cu numele prietenilor și cifrele lor, rămân pe dispozitivul tău.</p>
         <h3>Monedele cumpărate</h3>
@@ -34,7 +34,7 @@ const TEXT = {
         <h3>Ce trimiți altora</h3>
         <p>Când trimiți ceva din joc, alegi tu cui și prin ce aplicație.</p>
         <h3>Dacă ne scrii din joc</h3>
-        <p>„Trimite feedback” pregătește un email către ${mail} și îl deschide în aplicația ta de email. Jocul nu trimite nimic singur. Dacă raportezi o problemă și lași pornite detaliile tehnice, în email scriu versiunea jocului, modelul și sistemul dispozitivului, mărimea ecranului, limba și cifrele ultimului joc. Le vezi înainte și le poți șterge. Din email aflăm adresa ta și ce ne-ai scris. Le folosim ca să-ți răspundem și să reparăm jocul.</p>
+        <p>„Trimite feedback” pregătește un email către ${mail} și îl deschide în aplicația ta de email. Jocul nu trimite nimic singur. Dacă raportezi o problemă și lași pornite detaliile tehnice, în email scriu versiunea jocului, modelul și sistemul dispozitivului, mărimea ecranului, limba, cât a durat pornirea jocului și cifrele ultimului joc. Le vezi înainte și le poți șterge. Din email aflăm adresa ta și ce ne-ai scris. Le folosim ca să-ți răspundem și să reparăm jocul.</p>
         <h3>Microfon, cameră, locație</h3>
         <p>Jocul nu le folosește.</p>
       </section>
@@ -52,7 +52,7 @@ const TEXT = {
         <h2>Cât rămân datele și ce poți șterge</h2>
         <h3>Jocul de pe iPhone și iPad</h3>
         <p>Din joc nu ajunge la noi nimic despre tine, în afară de emailurile pe care ni le trimiți tu. Pe ele le păstrăm cât avem nevoie ca să-ți răspundem și să rezolvăm ce ne-ai scris. Le ștergem mai devreme dacă ne ceri.</p>
-        <p>Progresul îl poți șterge din joc: rotița din meniu, apoi „Șterge progresul”. Dispar salvarea de pe dispozitiv, cea din iCloud și lista ultimelor jocuri, la fel și pe celelalte dispozitive cu același iCloud. Rămân setările și numerele tranzacțiilor Apple, ca monedele cumpărate să se întoarcă în pungă.</p>
+        <p>Progresul îl poți șterge din joc: rotița din meniu, apoi „Șterge progresul”. Dispar salvarea de pe dispozitiv, cea din iCloud și lista ultimelor jocuri, la fel și pe celelalte dispozitive cu același iCloud. Rămân setările și numerele tranzacțiilor Apple, ca monedele cumpărate să se întoarcă în pungă. Dacă ai folosit Game Center, rămâne pe dispozitiv și o listă cu ce s-a trimis acolo, cu un cod calculat pentru contul tău, ca jocul să nu trimită un scor mai slab peste cel bun.</p>
         <p>Dacă ștergi doar aplicația, salvarea dispare de pe dispozitiv, iar copia din iCloud rămâne în contul tău și se întoarce dacă instalezi jocul din nou. Noi nu ajungem la ea. Dacă ai o întrebare, <a href="#contact">scrie-ne</a>.</p>
         <p>Scorurile și realizările stau la Apple, în contul tău Game Center, cât timp ai contul Apple. ${link(gameCenter("ro"), "Ce spune Apple despre Game Center")}.</p>
         <h3>Pagina asta</h3>
@@ -74,7 +74,7 @@ const TEXT = {
         <p>It has no account, no ads, no usage statistics and no tracking.</p>
         <h3>Your saved game</h3>
         <p>Your progress, bricks, coins, outfits and trophies are written on your phone or tablet and in your own iCloud, so you find them on your other device too. Next to them are the numbers of the Apple transactions that gave you coins and one code for each device, so that nothing is counted twice. The code is calculated: the device's identifier is neither written down nor sent. We cannot see your saved game.</p>
-        <p>Your last 30 runs, with their date and figures, are kept in a list on the device, and so are the settings. The game does not send them anywhere on its own.</p>
+        <p>Your last 30 runs and your longest one, with their date and figures, are kept in a list on the device, and so are the settings. The game does not send them anywhere on its own.</p>
         <h3>Game Center</h3>
         <p>It is up to you: while you are not signed in, the game sends nothing there. If you are signed in, the game sends Apple your scores, your time over the first 2 km and how you ran up to there, your longest run and how long it took, your achievements and how full each room of your school is. In the leaderboards, other players see your Game Center name and avatar, your score, your distance and your time. On the road, in their game, your friends may see a runner with your name, who moves as you did that day over the first 2 km. The last lists you saw, with your friends' names and figures, stay on your device.</p>
         <h3>Coins you buy</h3>
@@ -84,7 +84,7 @@ const TEXT = {
         <h3>What you send to others</h3>
         <p>When you send something from the game, you choose who gets it and through which app.</p>
         <h3>If you write to us from the game</h3>
-        <p>“Send feedback” prepares an email to ${mail} and opens it in your email app. The game sends nothing on its own. If you report a problem and leave the technical details on, the email contains the game version, the device model and system, the screen size, the language and the figures of your last run. You see them first and can delete them. From the email we learn your address and what you wrote. We use them to answer you and to fix the game.</p>
+        <p>“Send feedback” prepares an email to ${mail} and opens it in your email app. The game sends nothing on its own. If you report a problem and leave the technical details on, the email contains the game version, the device model and system, the screen size, the language, how long the game took to start and the figures of your last run. You see them first and can delete them. From the email we learn your address and what you wrote. We use them to answer you and to fix the game.</p>
         <h3>Microphone, camera, location</h3>
         <p>The game does not use them.</p>
       </section>
@@ -102,7 +102,7 @@ const TEXT = {
         <h2>How long data stays and what you can delete</h2>
         <h3>The iPhone and iPad game</h3>
         <p>Nothing about you reaches us from the game, except the emails you send us yourself. We keep those for as long as we need to answer you and to solve what you wrote about. We delete them sooner if you ask.</p>
-        <p>You can delete your progress in the game: the gear in the menu, then “Delete progress”. The saved game on the device, the one in iCloud and the list of your last runs disappear, also on your other devices with the same iCloud. The settings and the numbers of the Apple transactions stay, so that the coins you bought return to your purse.</p>
+        <p>You can delete your progress in the game: the gear in the menu, then “Delete progress”. The saved game on the device, the one in iCloud and the list of your last runs disappear, also on your other devices with the same iCloud. The settings and the numbers of the Apple transactions stay, so that the coins you bought return to your purse. If you have used Game Center, a list of what was sent there also stays on the device, with a code calculated for your account, so that the game does not send a weaker score over the good one.</p>
         <p>If you only delete the app, your saved game disappears from the device, while the copy in iCloud stays in your account and comes back if you install the game again. We cannot reach it. If you have a question, <a href="#contact">write to us</a>.</p>
         <p>Your scores and achievements stay with Apple, in your Game Center account, for as long as you have your Apple Account. ${link(gameCenter("en"), "What Apple says about Game Center")}.</p>
         <h3>This page</h3>
