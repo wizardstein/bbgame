@@ -20,7 +20,7 @@ const TEXT = {
         <h3>Am alt telefon. Unde e școala mea?</h3>
         <p>Pe iPhone și iPad, progresul se ține și în iCloud-ul tău. Pe un dispozitiv cu același iCloud, jocul îl aduce singur. E nevoie de internet și de iCloud pornit.</p>
         <h3>Vreau să o iau de la capăt</h3>
-        <p>Apasă rotița din meniu, apoi „Șterge progresul”. Se șterge pe toate dispozitivele cu același iCloud și nu se poate anula. Ce ai plătit se întoarce la tine.</p>
+        <p>Apasă rotița din meniu, apoi „Șterge progresul”. Se șterge pe toate dispozitivele cu același iCloud și nu se poate anula. Ce ai cumpărat și nu ai folosit rămâne.</p>
       </section>
 
       <section id="monede">
@@ -64,7 +64,7 @@ const TEXT = {
         <h3>I have another phone. Where is my school?</h3>
         <p>On iPhone and iPad, your progress is also kept in your own iCloud. On a device with the same iCloud, the game brings it over by itself. You need internet, and iCloud turned on.</p>
         <h3>I want to start over</h3>
-        <p>Tap the gear in the menu, then “Delete progress”. It is deleted on all devices with the same iCloud and cannot be undone. What you paid for comes back to you.</p>
+        <p>Tap the gear in the menu, then “Delete progress”. It is deleted on all devices with the same iCloud and cannot be undone. What you bought and have not used stays.</p>
       </section>
 
       <section id="monede">
