@@ -34,7 +34,7 @@ const TEXT = {
         <h3>Ce trimiți altora</h3>
         <p>Când trimiți ceva din joc, alegi tu cui și prin ce aplicație.</p>
         <h3>Dacă ne scrii din joc</h3>
-        <p>„Trimite feedback” pregătește un email către ${mail} și îl deschide în aplicația ta de email. Jocul nu trimite nimic singur. Dacă raportezi o problemă și lași pornite detaliile tehnice, în email scriu versiunea jocului, modelul și sistemul dispozitivului, mărimea ecranului, limba, cât a durat pornirea jocului și cifrele ultimului joc. Le vezi înainte și le poți șterge. Din email aflăm adresa ta și ce ne-ai scris. Le folosim ca să-ți răspundem și să reparăm jocul.</p>
+        <p>„Trimite feedback” pregătește un email către ${mail} și îl deschide în aplicația ta de email. Jocul nu trimite nimic singur. Dacă raportezi o problemă și lași pornite detaliile tehnice, în email scriu versiunea jocului, modelul și sistemul dispozitivului, mărimea ecranului, limba jocului și a telefonului, ora și fusul orar, dacă ai internet și dacă ai cerut mișcare redusă, cât a durat pornirea jocului, dacă jocul s-a oprit data trecută cât era pe ecran, ultimele ecrane deschise, cifrele ultimului joc, progresul tău, roaba pe care o împingi și cât e de uzată, starea clasamentelor și a salvării și ultimele erori. Le vezi înainte și le poți șterge. Din email aflăm adresa ta și ce ne-ai scris. Le folosim ca să-ți răspundem și să reparăm jocul.</p>
         <h3>Microfon, cameră, locație</h3>
         <p>Jocul nu le folosește.</p>
       </section>
@@ -84,7 +84,7 @@ const TEXT = {
         <h3>What you send to others</h3>
         <p>When you send something from the game, you choose who gets it and through which app.</p>
         <h3>If you write to us from the game</h3>
-        <p>“Send feedback” prepares an email to ${mail} and opens it in your email app. The game sends nothing on its own. If you report a problem and leave the technical details on, the email contains the game version, the device model and system, the screen size, the language, how long the game took to start and the figures of your last run. You see them first and can delete them. From the email we learn your address and what you wrote. We use them to answer you and to fix the game.</p>
+        <p>“Send feedback” prepares an email to ${mail} and opens it in your email app. The game sends nothing on its own. If you report a problem and leave the technical details on, the email contains the game version, the device model and system, the screen size, the language of the game and of your phone, the time and time zone, whether you are online and whether you asked for reduced motion, how long the game took to start, whether the game stopped last time while it was on screen, the latest screens you opened, the figures of your last run, your progress, the wheelbarrow you push and how worn it is, the state of the leaderboards and of the saved game, and the latest errors. You see them first and can delete them. From the email we learn your address and what you wrote. We use them to answer you and to fix the game.</p>
         <h3>Microphone, camera, location</h3>
         <p>The game does not use them.</p>
       </section>
